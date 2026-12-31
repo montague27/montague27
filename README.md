@@ -7,3 +7,5 @@
   &nbsp;
   <a href="https://t.me/montague777"><img src="./assets/telegram.svg" alt="Telegram @montague777" height="32" /></a>
 </p>
+
+I'm a product engineer building [Mglogi](https://mglogi.com/). My core focus is UI/UX.
