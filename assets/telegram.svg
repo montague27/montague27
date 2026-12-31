@@ -1,9 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="186" height="32" viewBox="0 0 186 32">
   <title>Telegram @montague777</title>
-  <path fill="#34383b" d="M6 0H44V32H0V6Z"/>
-  <path fill="#d1d3d4" d="M44 0H186V26L180 32H44Z"/>
+  <path fill="#f0e7d6" d="M6 0H44V32H0V6Z"/>
+  <path fill="#fff9ec" d="M44 0H186V26L180 32H44Z"/>
+  <path fill="#d2c7b4" d="M43 0H45V32H43Z"/>
   <circle cx="22" cy="16" r="11" fill="#28a8ea"/>
   <path fill="#fff" d="M15 15.6 28 10.5Q29.3 10 29 11.4L27 21.6Q26.8 22.7 25.7 22L21.2 18.7Q20.5 18.2 21.2 17.5L26 13Q26.4 12.5 25.8 12.8L19.2 17.1Q18.6 17.5 17.8 17.3L15 16.5Q14 16.1 15 15.6Z"/>
-  <text x="54" y="21" fill="#34383b" font-family="Arial, sans-serif" font-weight="bold" font-size="14">@montague777</text>
-  <path fill="none" stroke="#555b60" stroke-width="1.6" d="M166 20l8-8m-7 0h7v7"/>
+  <text x="54" y="21" fill="#443e37" font-family="Arial, sans-serif" font-weight="bold" font-size="14">@montague777</text>
+  <path fill="none" stroke="#64594b" stroke-width="1.6" d="M166 20l8-8m-7 0h7v7"/>
 </svg>
